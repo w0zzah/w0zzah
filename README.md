@@ -1,24 +1,6 @@
-### Hello World
+### hello_world
 
-<p align = "center"><br>
-    <a href="https://github.com/w0zzah">
-        <img src="https://raw.githubusercontent.com/w0zzah/stats/master/generated/overview.svg#gh-dark-mode-only" align="center"/>
-    </a>
-    <a href="https://github.com/maxtyson123">
-        <img src="https://raw.githubusercontent.com/w0zzah/stats/master/generated/languages.svg#gh-dark-mode-only" align="center"/>
-    </a>
-  </p>
-<!--
-**w0zzah/w0zzah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub, feel free to reach out anytime at conradwilsonn@gmail.com
+Make sure to check out some of my favourite projects such as Route Beer and Jormungandr (WIP)!
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software Engineering at University of Canterbury 2025-2029
